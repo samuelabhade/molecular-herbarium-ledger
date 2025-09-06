@@ -1,0 +1,23 @@
+[project]
+name = "molecular-herbarium-ledger"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/molecular-herbarium-ledger/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.molecular-herbarium-ledger]
+path = "contracts/molecular-herbarium-ledger.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
